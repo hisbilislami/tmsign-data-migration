@@ -556,20 +556,21 @@ SELECT setval(
 );
 
 
--- SNI city abbreviations (SNI 7657:2010 temporary baseline; not verified against 2023).
--- These values are based on the SNI 7657:2010 reference list; review before production execution.
+-- SNI 7657:2010 abbreviations (temporary baseline; not verified against SNI 7657:2023).
+-- Only entries explicitly confirmed in the SNI 7657:2010 table are populated here.
+-- All other city rows retain their existing sni_name value; no abbreviation is inferred.
 UPDATE "m_cities" AS target
 SET "sni_name" = source.sni_name,
     "updated_at" = CURRENT_TIMESTAMP
 FROM (
   VALUES
-    (4, 'MBO'),
-    (16, 'BTA'),
-    (17, 'SKY'),
-    (28, 'TBH'),
-    (48, 'CPT'),
-    (69, 'PWT'),
-    (73, 'SBY')
+    (4, 'MBO'), -- Kabupaten Aceh Barat / Meulaboh
+    (16, 'BTA'), -- Baturaja
+    (17, 'SKY'), -- Kabupaten Musi Banyuasin / Sekayu
+    (28, 'TBH'), -- Tembilahan
+    (48, 'CPT'), -- Kota Tangerang Selatan / Ciputat
+    (69, 'PWT'), -- Kabupaten Banyumas / Purwokerto
+    (73, 'SBY')  -- Kota Surabaya
 ) AS source(id, sni_name)
 WHERE target.id = source.id;
 
