@@ -1,77 +1,5 @@
 [
   {
-    "id": 4,
-    "name": "Meulaboh",
-    "province_id": 1,
-    "code": null,
-    "sni_name": null,
-    "active": true,
-    "created_at": "2025-07-07 09:34:38.448",
-    "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
-  },
-  {
-    "id": 16,
-    "name": "Baturaja",
-    "province_id": 3,
-    "code": null,
-    "sni_name": null,
-    "active": true,
-    "created_at": "2025-07-07 09:34:38.448",
-    "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
-  },
-  {
-    "id": 17,
-    "name": "Sekayu",
-    "province_id": 3,
-    "code": null,
-    "sni_name": null,
-    "active": true,
-    "created_at": "2025-07-07 09:34:38.448",
-    "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
-  },
-  {
-    "id": 28,
-    "name": "Tembilahan",
-    "province_id": 6,
-    "code": null,
-    "sni_name": null,
-    "active": true,
-    "created_at": "2025-07-07 09:34:38.448",
-    "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
-  },
-  {
-    "id": 48,
-    "name": "Tangerang Selatan",
-    "province_id": 16,
-    "code": null,
-    "sni_name": null,
-    "active": true,
-    "created_at": "2025-07-07 09:34:38.448",
-    "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
-  },
-  {
-    "id": 69,
-    "name": "Purwokerto",
-    "province_id": 19,
-    "code": null,
-    "sni_name": null,
-    "active": true,
-    "created_at": "2025-07-07 09:34:38.448",
-    "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
-  },
-  {
     "id": 1,
     "name": "KOTA BANDA ACEH",
     "province_id": 1,
@@ -80,8 +8,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 2,
@@ -92,8 +20,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3,
@@ -104,8 +32,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 5,
@@ -116,8 +44,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 6,
@@ -128,8 +56,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 7,
@@ -140,8 +68,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 8,
@@ -152,8 +80,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 9,
@@ -164,8 +92,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 10,
@@ -176,8 +104,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 11,
@@ -188,8 +116,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 12,
@@ -200,8 +128,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 13,
@@ -212,140 +140,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
-  },
-  {
-    "id": 14,
-    "name": "KOTA LUBUKLINGGAU",
-    "province_id": 3,
-    "code": "1674",
-    "sni_name": null,
-    "active": true,
-    "created_at": "2025-07-07 09:34:38.448",
-    "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
-  },
-  {
-    "id": 15,
-    "name": "KOTA PRABUMULIH",
-    "province_id": 3,
-    "code": "1672",
-    "sni_name": null,
-    "active": true,
-    "created_at": "2025-07-07 09:34:38.448",
-    "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
-  },
-  {
-    "id": 18,
-    "name": "KABUPATEN LAHAT",
-    "province_id": 3,
-    "code": "1604",
-    "sni_name": null,
-    "active": true,
-    "created_at": "2025-07-07 09:34:38.448",
-    "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
-  },
-  {
-    "id": 19,
-    "name": "KOTA PAGAR ALAM",
-    "province_id": 3,
-    "code": "1673",
-    "sni_name": null,
-    "active": true,
-    "created_at": "2025-07-07 09:34:38.448",
-    "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
-  },
-  {
-    "id": 20,
-    "name": "KOTA PADANG",
-    "province_id": 4,
-    "code": "1371",
-    "sni_name": null,
-    "active": true,
-    "created_at": "2025-07-07 09:34:38.448",
-    "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
-  },
-  {
-    "id": 21,
-    "name": "KOTA BUKITTINGGI",
-    "province_id": 4,
-    "code": "1375",
-    "sni_name": null,
-    "active": true,
-    "created_at": "2025-07-07 09:34:38.448",
-    "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
-  },
-  {
-    "id": 22,
-    "name": "KOTA PAYAKUMBUH",
-    "province_id": 4,
-    "code": "1376",
-    "sni_name": null,
-    "active": true,
-    "created_at": "2025-07-07 09:34:38.448",
-    "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
-  },
-  {
-    "id": 23,
-    "name": "KOTA SOLOK",
-    "province_id": 4,
-    "code": "1372",
-    "sni_name": null,
-    "active": true,
-    "created_at": "2025-07-07 09:34:38.448",
-    "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
-  },
-  {
-    "id": 24,
-    "name": "KOTA PARIAMAN",
-    "province_id": 4,
-    "code": "1377",
-    "sni_name": null,
-    "active": true,
-    "created_at": "2025-07-07 09:34:38.448",
-    "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
-  },
-  {
-    "id": 25,
-    "name": "KOTA BENGKULU",
-    "province_id": 5,
-    "code": "1771",
-    "sni_name": null,
-    "active": true,
-    "created_at": "2025-07-07 09:34:38.448",
-    "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
-  },
-  {
-    "id": 26,
-    "name": "KOTA PEKANBARU",
-    "province_id": 6,
-    "code": "1471",
-    "sni_name": null,
-    "active": true,
-    "created_at": "2025-07-07 09:34:38.448",
-    "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 27,
@@ -356,8 +152,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 29,
@@ -368,8 +164,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 30,
@@ -380,8 +176,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 31,
@@ -392,8 +188,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 32,
@@ -404,8 +200,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 33,
@@ -416,8 +212,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 34,
@@ -428,8 +224,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 35,
@@ -440,8 +236,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 36,
@@ -452,8 +248,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 37,
@@ -464,8 +260,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 38,
@@ -476,8 +272,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 39,
@@ -488,8 +284,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 40,
@@ -500,8 +296,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 41,
@@ -512,8 +308,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 42,
@@ -524,8 +320,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 43,
@@ -536,8 +332,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 44,
@@ -548,8 +344,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 45,
@@ -560,8 +356,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 46,
@@ -572,8 +368,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 47,
@@ -584,8 +380,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 49,
@@ -596,8 +392,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 50,
@@ -608,8 +404,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 51,
@@ -620,8 +416,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 52,
@@ -632,8 +428,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 53,
@@ -644,8 +440,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 54,
@@ -656,8 +452,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 55,
@@ -668,8 +464,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 56,
@@ -680,8 +476,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 57,
@@ -692,8 +488,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 58,
@@ -704,8 +500,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 59,
@@ -716,8 +512,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 60,
@@ -728,8 +524,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 61,
@@ -740,8 +536,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 62,
@@ -752,8 +548,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 63,
@@ -764,8 +560,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 64,
@@ -776,8 +572,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 65,
@@ -788,8 +584,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 66,
@@ -800,8 +596,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 67,
@@ -812,8 +608,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 68,
@@ -824,8 +620,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 70,
@@ -836,8 +632,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 71,
@@ -848,8 +644,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 72,
@@ -860,8 +656,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 74,
@@ -872,8 +668,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 75,
@@ -884,8 +680,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 76,
@@ -896,8 +692,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 77,
@@ -908,8 +704,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 78,
@@ -920,8 +716,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 79,
@@ -932,8 +728,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 80,
@@ -944,8 +740,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 81,
@@ -956,8 +752,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 82,
@@ -968,8 +764,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 83,
@@ -980,8 +776,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 84,
@@ -992,8 +788,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 85,
@@ -1004,8 +800,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 86,
@@ -1016,8 +812,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 87,
@@ -1028,8 +824,140 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
+  },
+  {
+    "id": 14,
+    "name": "KOTA LUBUKLINGGAU",
+    "province_id": 3,
+    "code": "1674",
+    "sni_name": null,
+    "active": true,
+    "created_at": "2025-07-07 09:34:38.448",
+    "deleted_at": null,
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
+  },
+  {
+    "id": 15,
+    "name": "KOTA PRABUMULIH",
+    "province_id": 3,
+    "code": "1672",
+    "sni_name": null,
+    "active": true,
+    "created_at": "2025-07-07 09:34:38.448",
+    "deleted_at": null,
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
+  },
+  {
+    "id": 18,
+    "name": "KABUPATEN LAHAT",
+    "province_id": 3,
+    "code": "1604",
+    "sni_name": null,
+    "active": true,
+    "created_at": "2025-07-07 09:34:38.448",
+    "deleted_at": null,
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
+  },
+  {
+    "id": 19,
+    "name": "KOTA PAGAR ALAM",
+    "province_id": 3,
+    "code": "1673",
+    "sni_name": null,
+    "active": true,
+    "created_at": "2025-07-07 09:34:38.448",
+    "deleted_at": null,
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
+  },
+  {
+    "id": 20,
+    "name": "KOTA PADANG",
+    "province_id": 4,
+    "code": "1371",
+    "sni_name": null,
+    "active": true,
+    "created_at": "2025-07-07 09:34:38.448",
+    "deleted_at": null,
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
+  },
+  {
+    "id": 21,
+    "name": "KOTA BUKITTINGGI",
+    "province_id": 4,
+    "code": "1375",
+    "sni_name": null,
+    "active": true,
+    "created_at": "2025-07-07 09:34:38.448",
+    "deleted_at": null,
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
+  },
+  {
+    "id": 22,
+    "name": "KOTA PAYAKUMBUH",
+    "province_id": 4,
+    "code": "1376",
+    "sni_name": null,
+    "active": true,
+    "created_at": "2025-07-07 09:34:38.448",
+    "deleted_at": null,
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
+  },
+  {
+    "id": 23,
+    "name": "KOTA SOLOK",
+    "province_id": 4,
+    "code": "1372",
+    "sni_name": null,
+    "active": true,
+    "created_at": "2025-07-07 09:34:38.448",
+    "deleted_at": null,
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
+  },
+  {
+    "id": 24,
+    "name": "KOTA PARIAMAN",
+    "province_id": 4,
+    "code": "1377",
+    "sni_name": null,
+    "active": true,
+    "created_at": "2025-07-07 09:34:38.448",
+    "deleted_at": null,
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
+  },
+  {
+    "id": 25,
+    "name": "KOTA BENGKULU",
+    "province_id": 5,
+    "code": "1771",
+    "sni_name": null,
+    "active": true,
+    "created_at": "2025-07-07 09:34:38.448",
+    "deleted_at": null,
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
+  },
+  {
+    "id": 26,
+    "name": "KOTA PEKANBARU",
+    "province_id": 6,
+    "code": "1471",
+    "sni_name": null,
+    "active": true,
+    "created_at": "2025-07-07 09:34:38.448",
+    "deleted_at": null,
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 88,
@@ -1040,8 +968,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 89,
@@ -1052,8 +980,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 1201,
@@ -1064,8 +992,8 @@
     "active": true,
     "created_at": "2018-07-13 09:44:43",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1202,
@@ -1076,8 +1004,8 @@
     "active": true,
     "created_at": "2018-07-13 09:44:44",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1203,
@@ -1088,8 +1016,8 @@
     "active": true,
     "created_at": "2018-07-13 09:44:45",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1204,
@@ -1100,8 +1028,8 @@
     "active": true,
     "created_at": "2018-07-13 09:44:46",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1205,
@@ -1112,8 +1040,8 @@
     "active": true,
     "created_at": "2018-07-13 09:44:47",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1206,
@@ -1124,8 +1052,8 @@
     "active": true,
     "created_at": "2018-07-13 09:44:48",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1207,
@@ -1136,8 +1064,8 @@
     "active": true,
     "created_at": "2018-07-13 09:44:49",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1208,
@@ -1148,8 +1076,8 @@
     "active": true,
     "created_at": "2018-07-13 09:44:50",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1209,
@@ -1160,8 +1088,8 @@
     "active": true,
     "created_at": "2018-07-13 09:44:51",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1210,
@@ -1172,8 +1100,8 @@
     "active": true,
     "created_at": "2018-07-13 09:44:52",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1211,
@@ -1184,8 +1112,8 @@
     "active": true,
     "created_at": "2018-07-13 09:44:53",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1212,
@@ -1196,8 +1124,8 @@
     "active": true,
     "created_at": "2018-07-13 09:44:54",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1213,
@@ -1208,8 +1136,8 @@
     "active": true,
     "created_at": "2018-07-13 09:44:55",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1214,
@@ -1220,8 +1148,8 @@
     "active": true,
     "created_at": "2018-07-13 09:44:56",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1215,
@@ -1232,8 +1160,8 @@
     "active": true,
     "created_at": "2018-07-13 09:44:57",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1216,
@@ -1244,8 +1172,8 @@
     "active": true,
     "created_at": "2018-07-13 09:44:58",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1217,
@@ -1256,8 +1184,8 @@
     "active": true,
     "created_at": "2018-07-13 09:44:59",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1218,
@@ -1268,8 +1196,8 @@
     "active": true,
     "created_at": "2018-07-13 09:45:00",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1219,
@@ -1280,8 +1208,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1220,
@@ -1292,8 +1220,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1221,
@@ -1304,8 +1232,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1222,
@@ -1316,8 +1244,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1223,
@@ -1328,8 +1256,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1224,
@@ -1340,8 +1268,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1225,
@@ -1352,8 +1280,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1277,
@@ -1364,8 +1292,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1301,
@@ -1376,8 +1304,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1302,
@@ -1388,20 +1316,20 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1303,
-    "name": "KABUPATEN SOLOK",
+    "name": "KOTA SOLOK",
     "province_id": 4,
-    "code": "1303",
+    "code": "1372",
     "sni_name": null,
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1304,
@@ -1412,8 +1340,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1305,
@@ -1424,8 +1352,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1306,
@@ -1436,8 +1364,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1307,
@@ -1448,8 +1376,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1308,
@@ -1460,8 +1388,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1309,
@@ -1472,8 +1400,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1310,
@@ -1484,8 +1412,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1311,
@@ -1496,8 +1424,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1312,
@@ -1508,8 +1436,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1373,
@@ -1520,8 +1448,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1374,
@@ -1532,8 +1460,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1401,
@@ -1544,8 +1472,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1402,
@@ -1556,8 +1484,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1403,
@@ -1568,8 +1496,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1404,
@@ -1580,8 +1508,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1405,
@@ -1592,8 +1520,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1406,
@@ -1604,8 +1532,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1103,
@@ -1616,8 +1544,8 @@
     "active": true,
     "created_at": "2018-07-13 09:44:22",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1104,
@@ -1628,8 +1556,8 @@
     "active": true,
     "created_at": "2018-07-13 09:44:23",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1105,
@@ -1640,8 +1568,8 @@
     "active": true,
     "created_at": "2018-07-13 09:44:24",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1106,
@@ -1652,8 +1580,8 @@
     "active": true,
     "created_at": "2018-07-13 09:44:25",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1107,
@@ -1664,8 +1592,8 @@
     "active": true,
     "created_at": "2018-07-13 09:44:26",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1108,
@@ -1676,8 +1604,8 @@
     "active": true,
     "created_at": "2018-07-13 09:44:27",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1109,
@@ -1688,8 +1616,8 @@
     "active": true,
     "created_at": "2018-07-13 09:44:28",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1110,
@@ -1700,8 +1628,8 @@
     "active": true,
     "created_at": "2018-07-13 09:44:29",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1111,
@@ -1712,8 +1640,8 @@
     "active": true,
     "created_at": "2018-07-13 09:44:30",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1112,
@@ -1724,8 +1652,8 @@
     "active": true,
     "created_at": "2018-07-13 09:44:31",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1113,
@@ -1736,8 +1664,8 @@
     "active": true,
     "created_at": "2018-07-13 09:44:32",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1114,
@@ -1748,8 +1676,8 @@
     "active": true,
     "created_at": "2018-07-13 09:44:33",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1115,
@@ -1760,8 +1688,8 @@
     "active": true,
     "created_at": "2018-07-13 09:44:34",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1116,
@@ -1772,8 +1700,8 @@
     "active": true,
     "created_at": "2018-07-13 09:44:35",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1117,
@@ -1784,8 +1712,8 @@
     "active": true,
     "created_at": "2018-07-13 09:44:36",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1118,
@@ -1796,8 +1724,8 @@
     "active": true,
     "created_at": "2018-07-13 09:44:37",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1172,
@@ -1808,8 +1736,8 @@
     "active": true,
     "created_at": "2018-07-13 09:44:39",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1407,
@@ -1820,8 +1748,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1408,
@@ -1832,8 +1760,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1409,
@@ -1844,8 +1772,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1410,
@@ -1856,8 +1784,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1501,
@@ -1868,8 +1796,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1502,
@@ -1880,8 +1808,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1503,
@@ -1892,8 +1820,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1504,
@@ -1904,8 +1832,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1505,
@@ -1916,8 +1844,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1506,
@@ -1928,8 +1856,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1507,
@@ -1940,8 +1868,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1508,
@@ -1952,8 +1880,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1509,
@@ -1964,8 +1892,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1601,
@@ -1976,8 +1904,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1602,
@@ -1988,8 +1916,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1603,
@@ -2000,8 +1928,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1605,
@@ -2012,8 +1940,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1606,
@@ -2024,8 +1952,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1607,
@@ -2036,8 +1964,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1608,
@@ -2048,8 +1976,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1609,
@@ -2060,8 +1988,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1610,
@@ -2072,8 +2000,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1611,
@@ -2084,8 +2012,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1612,
@@ -2096,8 +2024,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1613,
@@ -2108,8 +2036,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1701,
@@ -2120,8 +2048,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1702,
@@ -2132,8 +2060,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1703,
@@ -2144,8 +2072,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1704,
@@ -2156,8 +2084,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1705,
@@ -2168,8 +2096,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1706,
@@ -2180,8 +2108,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1707,
@@ -2192,8 +2120,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1708,
@@ -2204,8 +2132,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1709,
@@ -2216,8 +2144,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1801,
@@ -2228,8 +2156,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1802,
@@ -2240,8 +2168,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1803,
@@ -2252,8 +2180,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1804,
@@ -2264,8 +2192,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1805,
@@ -2276,8 +2204,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1806,
@@ -2288,8 +2216,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1807,
@@ -2300,8 +2228,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1808,
@@ -2312,8 +2240,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1809,
@@ -2324,8 +2252,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1810,
@@ -2336,8 +2264,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1811,
@@ -2348,8 +2276,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1812,
@@ -2360,8 +2288,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1813,
@@ -2372,8 +2300,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1901,
@@ -2384,8 +2312,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1902,
@@ -2396,8 +2324,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1903,
@@ -2408,8 +2336,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1904,
@@ -2420,8 +2348,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1905,
@@ -2432,8 +2360,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1906,
@@ -2444,8 +2372,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 2101,
@@ -2456,8 +2384,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 2102,
@@ -2468,8 +2396,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 2103,
@@ -2480,8 +2408,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 2104,
@@ -2492,8 +2420,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 2105,
@@ -2504,8 +2432,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3101,
@@ -2516,32 +2444,32 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3201,
-    "name": "KABUPATEN BOGOR",
+    "name": "KOTA BOGOR",
     "province_id": 18,
-    "code": "3201",
+    "code": "3271",
     "sni_name": null,
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3202,
-    "name": "KABUPATEN SUKABUMI",
+    "name": "KOTA SUKABUMI",
     "province_id": 18,
-    "code": "3202",
+    "code": "3272",
     "sni_name": null,
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3203,
@@ -2552,20 +2480,20 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3204,
-    "name": "KABUPATEN BANDUNG",
+    "name": "KOTA BANDUNG",
     "province_id": 18,
-    "code": "3204",
+    "code": "3273",
     "sni_name": null,
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3205,
@@ -2576,20 +2504,20 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3206,
-    "name": "KABUPATEN TASIKMALAYA",
+    "name": "KOTA TASIKMALAYA",
     "province_id": 18,
-    "code": "3206",
+    "code": "3278",
     "sni_name": null,
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3207,
@@ -2600,8 +2528,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3208,
@@ -2612,20 +2540,20 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3209,
-    "name": "KABUPATEN CIREBON",
+    "name": "KOTA CIREBON",
     "province_id": 18,
-    "code": "3209",
+    "code": "3274",
     "sni_name": null,
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3210,
@@ -2636,8 +2564,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3211,
@@ -2648,8 +2576,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3212,
@@ -2660,8 +2588,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3213,
@@ -2672,8 +2600,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3214,
@@ -2684,8 +2612,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3215,
@@ -2696,20 +2624,20 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3216,
-    "name": "KABUPATEN BEKASI",
+    "name": "KOTA BEKASI",
     "province_id": 18,
-    "code": "3216",
+    "code": "3275",
     "sni_name": null,
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3217,
@@ -2720,8 +2648,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3218,
@@ -2732,8 +2660,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3301,
@@ -2744,8 +2672,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3302,
@@ -2756,8 +2684,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3303,
@@ -2768,8 +2696,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3304,
@@ -2780,8 +2708,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3305,
@@ -2792,8 +2720,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3306,
@@ -2804,8 +2732,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3307,
@@ -2816,20 +2744,20 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3308,
-    "name": "KABUPATEN MAGELANG",
+    "name": "KOTA MAGELANG",
     "province_id": 19,
-    "code": "3308",
+    "code": "3371",
     "sni_name": null,
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3309,
@@ -2840,8 +2768,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3310,
@@ -2852,8 +2780,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3311,
@@ -2864,8 +2792,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3312,
@@ -2876,8 +2804,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3313,
@@ -2888,8 +2816,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3314,
@@ -2900,8 +2828,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3315,
@@ -2912,8 +2840,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3316,
@@ -2924,8 +2852,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3317,
@@ -2936,8 +2864,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3318,
@@ -2948,8 +2876,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3321,
@@ -2960,20 +2888,20 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3322,
-    "name": "KABUPATEN SEMARANG",
+    "name": "KOTA SEMARANG",
     "province_id": 19,
-    "code": "3322",
+    "code": "3374",
     "sni_name": null,
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3323,
@@ -2984,8 +2912,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3324,
@@ -2996,8 +2924,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3325,
@@ -3008,20 +2936,20 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3326,
-    "name": "KABUPATEN PEKALONGAN",
+    "name": "KOTA PEKALONGAN",
     "province_id": 19,
-    "code": "3326",
+    "code": "3375",
     "sni_name": null,
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3327,
@@ -3032,20 +2960,20 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3328,
-    "name": "KABUPATEN TEGAL",
+    "name": "KOTA TEGAL",
     "province_id": 19,
-    "code": "3328",
+    "code": "3376",
     "sni_name": null,
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3329,
@@ -3056,8 +2984,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3401,
@@ -3068,8 +2996,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3402,
@@ -3080,8 +3008,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3403,
@@ -3092,8 +3020,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3404,
@@ -3104,8 +3032,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3501,
@@ -3116,8 +3044,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3502,
@@ -3128,8 +3056,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3503,
@@ -3140,8 +3068,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3504,
@@ -3152,44 +3080,44 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3505,
-    "name": "KABUPATEN BLITAR",
+    "name": "KOTA BLITAR",
     "province_id": 21,
-    "code": "3505",
+    "code": "3572",
     "sni_name": null,
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3506,
-    "name": "KABUPATEN KEDIRI",
+    "name": "KOTA KEDIRI",
     "province_id": 21,
-    "code": "3506",
+    "code": "3571",
     "sni_name": null,
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3507,
-    "name": "KABUPATEN MALANG",
+    "name": "KOTA MALANG",
     "province_id": 21,
-    "code": "3507",
+    "code": "3573",
     "sni_name": null,
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3508,
@@ -3200,8 +3128,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3509,
@@ -3212,8 +3140,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3510,
@@ -3224,8 +3152,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3511,
@@ -3236,8 +3164,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3512,
@@ -3248,32 +3176,32 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3513,
-    "name": "KABUPATEN PROBOLINGGO",
+    "name": "KOTA PROBOLINGGO",
     "province_id": 21,
-    "code": "3513",
+    "code": "3574",
     "sni_name": null,
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3514,
-    "name": "KABUPATEN PASURUAN",
+    "name": "KOTA PASURUAN",
     "province_id": 21,
-    "code": "3514",
+    "code": "3575",
     "sni_name": null,
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3515,
@@ -3284,20 +3212,20 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3516,
-    "name": "KABUPATEN MOJOKERTO",
+    "name": "KOTA MOJOKERTO",
     "province_id": 21,
-    "code": "3516",
+    "code": "3576",
     "sni_name": null,
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3517,
@@ -3308,8 +3236,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3518,
@@ -3320,20 +3248,20 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3519,
-    "name": "KABUPATEN MADIUN",
+    "name": "KOTA MADIUN",
     "province_id": 21,
-    "code": "3519",
+    "code": "3577",
     "sni_name": null,
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3520,
@@ -3344,8 +3272,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3521,
@@ -3356,8 +3284,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3522,
@@ -3368,8 +3296,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3523,
@@ -3380,8 +3308,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3524,
@@ -3392,8 +3320,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3525,
@@ -3404,8 +3332,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3526,
@@ -3416,8 +3344,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3527,
@@ -3428,8 +3356,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3528,
@@ -3440,8 +3368,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3529,
@@ -3452,8 +3380,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3601,
@@ -3464,8 +3392,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3602,
@@ -3476,32 +3404,32 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3603,
-    "name": "KABUPATEN TANGERANG",
+    "name": "KOTA TANGERANG",
     "province_id": 16,
-    "code": "3603",
+    "code": "3671",
     "sni_name": null,
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 3604,
-    "name": "KABUPATEN SERANG",
+    "name": "KOTA SERANG",
     "province_id": 16,
-    "code": "3604",
+    "code": "3673",
     "sni_name": null,
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 5101,
@@ -3512,8 +3440,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 5102,
@@ -3524,8 +3452,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 5104,
@@ -3536,8 +3464,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 5105,
@@ -3548,8 +3476,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 5106,
@@ -3560,8 +3488,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 5107,
@@ -3572,8 +3500,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 5108,
@@ -3584,8 +3512,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 5201,
@@ -3596,8 +3524,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 5202,
@@ -3608,8 +3536,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 5203,
@@ -3620,8 +3548,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 5204,
@@ -3632,8 +3560,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 5205,
@@ -3644,20 +3572,20 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 5206,
-    "name": "KABUPATEN BIMA",
+    "name": "KOTA BIMA",
     "province_id": 24,
-    "code": "5206",
+    "code": "5272",
     "sni_name": null,
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 5207,
@@ -3668,8 +3596,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 5208,
@@ -3680,8 +3608,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 5301,
@@ -3692,8 +3620,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 5302,
@@ -3704,20 +3632,20 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 5303,
-    "name": "KABUPATEN KUPANG",
+    "name": "KOTA KUPANG",
     "province_id": 23,
-    "code": "5303",
+    "code": "5371",
     "sni_name": null,
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 5304,
@@ -3728,8 +3656,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 5305,
@@ -3740,8 +3668,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 5306,
@@ -3752,8 +3680,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 5307,
@@ -3764,8 +3692,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 5308,
@@ -3776,8 +3704,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 5309,
@@ -3788,8 +3716,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 5310,
@@ -3800,8 +3728,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 5311,
@@ -3812,8 +3740,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 5312,
@@ -3824,8 +3752,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 5313,
@@ -3836,8 +3764,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 5314,
@@ -3848,8 +3776,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 5315,
@@ -3860,8 +3788,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 5316,
@@ -3872,8 +3800,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 5317,
@@ -3884,8 +3812,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 5318,
@@ -3896,8 +3824,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 5319,
@@ -3908,8 +3836,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 5320,
@@ -3920,8 +3848,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 5321,
@@ -3932,8 +3860,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 6101,
@@ -3944,8 +3872,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 6102,
@@ -3956,8 +3884,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 6103,
@@ -3968,8 +3896,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 6104,
@@ -3980,8 +3908,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 6105,
@@ -3992,8 +3920,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 6106,
@@ -4004,8 +3932,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 6107,
@@ -4016,8 +3944,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 6108,
@@ -4028,8 +3956,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 6109,
@@ -4040,8 +3968,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 6110,
@@ -4052,8 +3980,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 5103,
@@ -4064,8 +3992,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 3674,
@@ -4076,8 +4004,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 6111,
@@ -4088,8 +4016,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 6112,
@@ -4100,8 +4028,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 6201,
@@ -4112,8 +4040,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 6202,
@@ -4124,8 +4052,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 6203,
@@ -4136,8 +4064,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 6204,
@@ -4148,8 +4076,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 6205,
@@ -4160,8 +4088,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 6206,
@@ -4172,8 +4100,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 6207,
@@ -4184,8 +4112,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 6208,
@@ -4196,8 +4124,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 6209,
@@ -4208,8 +4136,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 6210,
@@ -4220,8 +4148,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 6211,
@@ -4232,8 +4160,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 6212,
@@ -4244,8 +4172,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 6213,
@@ -4256,8 +4184,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 6301,
@@ -4268,8 +4196,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 6302,
@@ -4280,8 +4208,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 6303,
@@ -4292,8 +4220,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 6304,
@@ -4304,8 +4232,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 6305,
@@ -4316,8 +4244,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 6306,
@@ -4328,8 +4256,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 6307,
@@ -4340,8 +4268,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 6308,
@@ -4352,8 +4280,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 6309,
@@ -4364,8 +4292,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 6310,
@@ -4376,8 +4304,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 6311,
@@ -4388,8 +4316,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 6401,
@@ -4400,8 +4328,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 6402,
@@ -4412,8 +4340,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 6403,
@@ -4424,8 +4352,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 6404,
@@ -4436,8 +4364,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 6405,
@@ -4448,8 +4376,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 6409,
@@ -4460,8 +4388,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 6411,
@@ -4472,8 +4400,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 6501,
@@ -4484,8 +4412,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 6502,
@@ -4496,8 +4424,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 6503,
@@ -4508,8 +4436,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 6504,
@@ -4520,8 +4448,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7101,
@@ -4532,8 +4460,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7102,
@@ -4544,8 +4472,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7103,
@@ -4556,8 +4484,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7104,
@@ -4568,8 +4496,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7105,
@@ -4580,8 +4508,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7106,
@@ -4592,8 +4520,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7107,
@@ -4604,8 +4532,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7108,
@@ -4616,8 +4544,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7110,
@@ -4628,8 +4556,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7111,
@@ -4640,8 +4568,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7174,
@@ -4652,8 +4580,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7201,
@@ -4664,8 +4592,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7202,
@@ -4676,8 +4604,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7203,
@@ -4688,8 +4616,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7204,
@@ -4700,8 +4628,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7205,
@@ -4712,8 +4640,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7206,
@@ -4724,8 +4652,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7207,
@@ -4736,8 +4664,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7208,
@@ -4748,8 +4676,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7209,
@@ -4760,8 +4688,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7210,
@@ -4772,8 +4700,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7211,
@@ -4784,8 +4712,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7212,
@@ -4796,8 +4724,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7301,
@@ -4808,8 +4736,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7302,
@@ -4820,8 +4748,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7303,
@@ -4832,8 +4760,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7304,
@@ -4844,8 +4772,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7305,
@@ -4856,8 +4784,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7306,
@@ -4868,8 +4796,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7307,
@@ -4880,8 +4808,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7308,
@@ -4892,8 +4820,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7309,
@@ -4904,8 +4832,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7310,
@@ -4916,8 +4844,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7311,
@@ -4928,8 +4856,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7312,
@@ -4940,8 +4868,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7313,
@@ -4952,8 +4880,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7314,
@@ -4964,8 +4892,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7315,
@@ -4976,8 +4904,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7316,
@@ -4988,8 +4916,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7317,
@@ -5000,8 +4928,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7318,
@@ -5012,8 +4940,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7322,
@@ -5024,8 +4952,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7325,
@@ -5036,8 +4964,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7326,
@@ -5048,8 +4976,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7401,
@@ -5060,8 +4988,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7402,
@@ -5072,8 +5000,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7403,
@@ -5084,8 +5012,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7404,
@@ -5096,8 +5024,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7405,
@@ -5108,8 +5036,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7406,
@@ -5120,8 +5048,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7407,
@@ -5132,8 +5060,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7408,
@@ -5144,8 +5072,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7409,
@@ -5156,8 +5084,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7410,
@@ -5168,8 +5096,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7411,
@@ -5180,8 +5108,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7412,
@@ -5192,8 +5120,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7413,
@@ -5204,8 +5132,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7414,
@@ -5216,8 +5144,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7415,
@@ -5228,8 +5156,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7472,
@@ -5240,8 +5168,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7501,
@@ -5252,20 +5180,20 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7502,
-    "name": "KABUPATEN GORONTALO",
+    "name": "KOTA GORONTALO",
     "province_id": 25,
-    "code": "7502",
+    "code": "7571",
     "sni_name": null,
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7503,
@@ -5276,8 +5204,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7504,
@@ -5288,8 +5216,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7505,
@@ -5300,8 +5228,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7601,
@@ -5312,8 +5240,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7602,
@@ -5324,8 +5252,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7603,
@@ -5336,8 +5264,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7605,
@@ -5348,8 +5276,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 7606,
@@ -5360,8 +5288,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 8101,
@@ -5372,8 +5300,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 8102,
@@ -5384,8 +5312,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 8103,
@@ -5396,8 +5324,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 8104,
@@ -5408,8 +5336,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 8105,
@@ -5420,8 +5348,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 8106,
@@ -5432,8 +5360,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 8107,
@@ -5444,8 +5372,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 8108,
@@ -5456,8 +5384,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 8109,
@@ -5468,8 +5396,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 8172,
@@ -5480,8 +5408,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 8201,
@@ -5492,8 +5420,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 8202,
@@ -5504,8 +5432,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 8203,
@@ -5516,8 +5444,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 8204,
@@ -5528,8 +5456,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 8205,
@@ -5540,8 +5468,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 8206,
@@ -5552,8 +5480,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 8207,
@@ -5564,8 +5492,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 8208,
@@ -5576,8 +5504,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 9101,
@@ -5588,8 +5516,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 9102,
@@ -5600,8 +5528,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 9103,
@@ -5612,8 +5540,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 9104,
@@ -5624,8 +5552,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 9106,
@@ -5636,20 +5564,20 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 9107,
-    "name": "KABUPATEN SORONG",
+    "name": "KOTA SORONG",
     "province_id": 33,
-    "code": "9107",
+    "code": "9171",
     "sni_name": null,
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 9108,
@@ -5660,8 +5588,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 9109,
@@ -5672,8 +5600,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 9110,
@@ -5684,8 +5612,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 9111,
@@ -5696,8 +5624,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 9112,
@@ -5708,8 +5636,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 9401,
@@ -5720,8 +5648,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 9402,
@@ -5732,20 +5660,20 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 9403,
-    "name": "KABUPATEN JAYAPURA",
+    "name": "KOTA JAYAPURA",
     "province_id": 34,
-    "code": "9403",
+    "code": "9471",
     "sni_name": null,
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 9404,
@@ -5756,8 +5684,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 9408,
@@ -5768,8 +5696,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 9409,
@@ -5780,8 +5708,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 9410,
@@ -5792,8 +5720,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 9411,
@@ -5804,8 +5732,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 9412,
@@ -5816,8 +5744,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 9413,
@@ -5828,8 +5756,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 9414,
@@ -5840,8 +5768,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 9415,
@@ -5852,8 +5780,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 9416,
@@ -5864,8 +5792,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 9417,
@@ -5876,8 +5804,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 9418,
@@ -5888,8 +5816,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 9419,
@@ -5900,8 +5828,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 9420,
@@ -5912,8 +5840,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 9426,
@@ -5924,8 +5852,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 9427,
@@ -5936,8 +5864,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 9428,
@@ -5948,8 +5876,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 9429,
@@ -5960,8 +5888,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 9430,
@@ -5972,8 +5900,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 9431,
@@ -5984,8 +5912,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 9432,
@@ -5996,8 +5924,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 9433,
@@ -6008,8 +5936,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 9434,
@@ -6020,8 +5948,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 9435,
@@ -6032,8 +5960,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 9436,
@@ -6044,8 +5972,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 7109,
@@ -6056,8 +5984,8 @@
     "active": true,
     "created_at": "2018-07-13 09:00:04",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 1102,
@@ -6068,8 +5996,8 @@
     "active": true,
     "created_at": "2018-07-13 09:44:21",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 1101,
@@ -6080,8 +6008,8 @@
     "active": true,
     "created_at": "2018-07-13 09:44:20",
     "deleted_at": null,
-    "updated_at": null,
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
   },
   {
     "id": 90,
@@ -6092,8 +6020,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 91,
@@ -6104,8 +6032,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 92,
@@ -6116,8 +6044,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 93,
@@ -6128,8 +6056,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 94,
@@ -6140,8 +6068,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 95,
@@ -6152,8 +6080,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 3
   },
   {
     "id": 96,
@@ -6164,8 +6092,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 97,
@@ -6176,8 +6104,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 98,
@@ -6188,8 +6116,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 99,
@@ -6200,8 +6128,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 100,
@@ -6212,8 +6140,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 101,
@@ -6224,8 +6152,8 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
-    "timezone_id": null
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 4
   },
   {
     "id": 73,
@@ -6236,7 +6164,79 @@
     "active": true,
     "created_at": "2025-07-07 09:34:38.448",
     "deleted_at": null,
-    "updated_at": "2026-12-10 09:36:28.326",
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
+  },
+  {
+    "id": 4,
+    "name": "Meulaboh",
+    "province_id": 1,
+    "code": "1107",
+    "sni_name": null,
+    "active": true,
+    "created_at": "2025-07-07 09:34:38.448",
+    "deleted_at": null,
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
+  },
+  {
+    "id": 16,
+    "name": "Baturaja",
+    "province_id": 3,
+    "code": "1601",
+    "sni_name": null,
+    "active": true,
+    "created_at": "2025-07-07 09:34:38.448",
+    "deleted_at": null,
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
+  },
+  {
+    "id": 17,
+    "name": "Sekayu",
+    "province_id": 3,
+    "code": "1606",
+    "sni_name": null,
+    "active": true,
+    "created_at": "2025-07-07 09:34:38.448",
+    "deleted_at": null,
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
+  },
+  {
+    "id": 28,
+    "name": "Tembilahan",
+    "province_id": 6,
+    "code": "1403",
+    "sni_name": null,
+    "active": true,
+    "created_at": "2025-07-07 09:34:38.448",
+    "deleted_at": null,
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
+  },
+  {
+    "id": 48,
+    "name": "Tangerang Selatan",
+    "province_id": 16,
+    "code": "3674",
+    "sni_name": null,
+    "active": true,
+    "created_at": "2025-07-07 09:34:38.448",
+    "deleted_at": null,
+    "updated_at": "2026-12-10 10:02:21.046",
+    "timezone_id": 1
+  },
+  {
+    "id": 69,
+    "name": "Purwokerto",
+    "province_id": 19,
+    "code": "3302",
+    "sni_name": null,
+    "active": true,
+    "created_at": "2025-07-07 09:34:38.448",
+    "deleted_at": null,
+    "updated_at": "2026-12-10 10:02:21.046",
     "timezone_id": 1
   }
 ]
