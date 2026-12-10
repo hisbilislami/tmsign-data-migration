@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1,
+    "code": "WIB",
+    "name": "Waktu Indonsia Barat",
+    "offset_sdt": "+7",
+    "offset_dst": "+7",
+    "abbrevation_sdt": "GMT+7",
+    "abbrevation_dst": "GMT+7",
+    "active": true,
+    "created_at": "2025-07-16 07:20:27.076",
+    "updated_at": "2025-07-16 07:20:45.954",
+    "deleted_at": null
+  },
+  {
+    "id": 3,
+    "code": "WITA",
+    "name": "Waktu Indonesia Tengah",
+    "offset_sdt": "+8",
+    "offset_dst": "+8",
+    "abbrevation_sdt": "GMT+8",
+    "abbrevation_dst": "GMT+8",
+    "active": true,
+    "created_at": "2026-12-10 08:55:48.671",
+    "updated_at": "2026-12-10 08:55:48.671",
+    "deleted_at": null
+  },
+  {
+    "id": 4,
+    "code": "WIT",
+    "name": "Waktu Indonesia Timur",
+    "offset_sdt": "+9",
+    "offset_dst": "+9",
+    "abbrevation_sdt": "GMT+9",
+    "abbrevation_dst": "GMT+9",
+    "active": true,
+    "created_at": "2026-12-10 08:55:48.671",
+    "updated_at": "2026-12-10 08:55:48.671",
+    "deleted_at": null
+  }
+]
