@@ -555,6 +555,25 @@ SELECT setval(
   true
 );
 
+
+-- SNI city abbreviations (SNI 7657:2010 temporary baseline; not verified against 2023).
+-- These values are based on the SNI 7657:2010 reference list; review before production execution.
+UPDATE "m_cities" AS target
+SET "sni_name" = source.sni_name,
+    "updated_at" = CURRENT_TIMESTAMP
+FROM (
+  VALUES
+    (4, 'MBO'),
+    (16, 'BTA'),
+    (17, 'SKY'),
+    (28, 'TBH'),
+    (48, 'CPT'),
+    (69, 'PWT'),
+    (73, 'SBY')
+) AS source(id, sni_name)
+WHERE target.id = source.id;
+
+
 COMMIT;
 
 -- Timezone IDs resolved from tmsign-timezone.json by code:
