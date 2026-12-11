@@ -18,4 +18,10 @@ export interface ApiDefinition {
       destroy: typeof routes['profile.access_tokens.destroy']
     }
   }
+  districts: {
+    index: typeof routes['districts.index']
+  }
+  subdistricts: {
+    index: typeof routes['subdistricts.index']
+  }
 }

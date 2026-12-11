@@ -5,11 +5,26 @@
 
 /// <reference path="./manifest.d.ts" />
 import type { InferData, InferVariants } from '@adonisjs/core/types/transformers'
+import type MDistrictTransformer from '#transformers/m_district_transformer'
 import type UserTransformer from '#transformers/user_transformer'
+import type MCityTransformer from '#transformers/m_city_transformer'
+import type MSubdistrictTransformer from '#transformers/m_subdistrict_transformer'
 
 export namespace Data {
+  export type MDistrict = InferData<MDistrictTransformer>
+  export namespace MDistrict {
+    export type Variants = InferVariants<MDistrictTransformer>
+  }
   export type User = InferData<UserTransformer>
   export namespace User {
     export type Variants = InferVariants<UserTransformer>
+  }
+  export type MCity = InferData<MCityTransformer>
+  export namespace MCity {
+    export type Variants = InferVariants<MCityTransformer>
+  }
+  export type MSubdistrict = InferData<MSubdistrictTransformer>
+  export namespace MSubdistrict {
+    export type Variants = InferVariants<MSubdistrictTransformer>
   }
 }

@@ -32,6 +32,18 @@ const routes = {
     tokens: [[0,"api"],[0,"v1"],[0,"account"],[0,"logout"]],
     types: placeholder as Registry['profile.access_tokens.destroy']['types'],
   },
+  'districts.index': {
+    methods: ["GET","HEAD"],
+    pattern: '/districts',
+    tokens: [[0,"districts"]],
+    types: placeholder as Registry['districts.index']['types'],
+  },
+  'subdistricts.index': {
+    methods: ["GET","HEAD"],
+    pattern: '/subdistricts',
+    tokens: [[0,"subdistricts"]],
+    types: placeholder as Registry['subdistricts.index']['types'],
+  },
 } as const satisfies Record<string, AdonisEndpoint>
 
 export { routes }

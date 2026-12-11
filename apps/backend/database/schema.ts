@@ -7,44 +7,1010 @@
 import { BaseModel, column } from '@adonisjs/lucid/orm'
 import { DateTime } from 'luxon'
 
-export class AuthAccessTokenSchema extends BaseModel {
-  static $columns = ['abilities', 'createdAt', 'expiresAt', 'hash', 'id', 'lastUsedAt', 'name', 'tokenableId', 'type', 'updatedAt'] as const
-  $columns = AuthAccessTokenSchema.$columns
+export class TestSchema extends BaseModel {
+  static $columns = ['code', 'id'] as const
+  $columns = TestSchema.$columns
   @column()
-  declare abilities: string
-  @column.dateTime({ autoCreate: true })
-  declare createdAt: DateTime | null
-  @column.dateTime()
-  declare expiresAt: DateTime | null
-  @column()
-  declare hash: string
+  declare code: string
   @column({ isPrimary: true })
   declare id: number
+}
+
+export class EsignPrismaMigrationSchema extends BaseModel {
+  static $columns = ['appliedStepsCount', 'checksum', 'finishedAt', 'id', 'logs', 'migrationName', 'rolledBackAt', 'startedAt'] as const
+  $columns = EsignPrismaMigrationSchema.$columns
+  @column()
+  declare appliedStepsCount: number
+  @column()
+  declare checksum: string
   @column.dateTime()
-  declare lastUsedAt: DateTime | null
+  declare finishedAt: DateTime | null
+  @column({ isPrimary: true })
+  declare id: string
   @column()
-  declare name: string | null
+  declare logs: string | null
   @column()
-  declare tokenableId: number
+  declare migrationName: string
+  @column.dateTime()
+  declare rolledBackAt: DateTime | null
+  @column.dateTime()
+  declare startedAt: DateTime
+}
+
+export class PrismaMigrationSchema extends BaseModel {
+  static $columns = ['appliedStepsCount', 'checksum', 'finishedAt', 'id', 'logs', 'migrationName', 'rolledBackAt', 'startedAt'] as const
+  $columns = PrismaMigrationSchema.$columns
   @column()
-  declare type: string
+  declare appliedStepsCount: number
+  @column()
+  declare checksum: string
+  @column.dateTime()
+  declare finishedAt: DateTime | null
+  @column({ isPrimary: true })
+  declare id: string
+  @column()
+  declare logs: string | null
+  @column()
+  declare migrationName: string
+  @column.dateTime()
+  declare rolledBackAt: DateTime | null
+  @column.dateTime()
+  declare startedAt: DateTime
+}
+
+export class MActivityLogSchema extends BaseModel {
+  static $columns = ['action', 'createdAt', 'id', 'ipAddress', 'tenantId', 'updatedAt', 'userId'] as const
+  $columns = MActivityLogSchema.$columns
+  @column()
+  declare action: string
+  @column.dateTime({ autoCreate: true })
+  declare createdAt: DateTime
+  @column({ isPrimary: true })
+  declare id: number
+  @column()
+  declare ipAddress: string
+  @column()
+  declare tenantId: string | null
+  @column.dateTime({ autoCreate: true, autoUpdate: true })
+  declare updatedAt: DateTime
+  @column()
+  declare userId: number
+}
+
+export class EsignMActivityLogSchema extends BaseModel {
+  static $columns = ['action', 'category', 'createdAt', 'deletedAt', 'id', 'ipAddress', 'tenantId', 'updatedAt', 'userId'] as const
+  $columns = EsignMActivityLogSchema.$columns
+  @column()
+  declare action: string
+  @column()
+  declare category: string | null
+  @column.dateTime({ autoCreate: true })
+  declare createdAt: DateTime
+  @column.dateTime()
+  declare deletedAt: DateTime | null
+  @column({ isPrimary: true })
+  declare id: number
+  @column()
+  declare ipAddress: string
+  @column()
+  declare tenantId: string | null
+  @column.dateTime({ autoCreate: true, autoUpdate: true })
+  declare updatedAt: DateTime
+  @column()
+  declare userId: number
+}
+
+export class MCitySchema extends BaseModel {
+  static $columns = ['active', 'code', 'createdAt', 'deletedAt', 'id', 'name', 'provinceId', 'sniName', 'timezoneId', 'updatedAt'] as const
+  $columns = MCitySchema.$columns
+  @column()
+  declare active: boolean
+  @column()
+  declare code: string | null
+  @column.dateTime({ autoCreate: true })
+  declare createdAt: DateTime
+  @column.dateTime()
+  declare deletedAt: DateTime | null
+  @column({ isPrimary: true })
+  declare id: number
+  @column()
+  declare name: string
+  @column()
+  declare provinceId: number
+  @column()
+  declare sniName: string | null
+  @column()
+  declare timezoneId: number | null
   @column.dateTime({ autoCreate: true, autoUpdate: true })
   declare updatedAt: DateTime | null
 }
 
-export class UserSchema extends BaseModel {
-  static $columns = ['createdAt', 'email', 'fullName', 'id', 'password', 'updatedAt'] as const
-  $columns = UserSchema.$columns
+export class MClientSchema extends BaseModel {
+  static $columns = ['active', 'apiUrl', 'clientId', 'clientSecretHash', 'createdAt', 'deletedAt', 'id', 'name', 'updatedAt'] as const
+  $columns = MClientSchema.$columns
+  @column()
+  declare active: boolean
+  @column()
+  declare apiUrl: string | null
+  @column()
+  declare clientId: string
+  @column()
+  declare clientSecretHash: string | null
+  @column.dateTime({ autoCreate: true })
+  declare createdAt: DateTime
+  @column.dateTime()
+  declare deletedAt: DateTime | null
+  @column({ isPrimary: true })
+  declare id: number
+  @column()
+  declare name: string | null
+  @column.dateTime({ autoCreate: true, autoUpdate: true })
+  declare updatedAt: DateTime
+}
+
+export class MCompanySchema extends BaseModel {
+  static $columns = ['active', 'clientId', 'code', 'createdAt', 'deletedAt', 'displayName', 'email', 'id', 'name', 'phoneNumber', 'registeredDate', 'registeredNumber', 'remaks', 'updatedAt'] as const
+  $columns = MCompanySchema.$columns
+  @column()
+  declare active: boolean
+  @column()
+  declare clientId: number | null
+  @column()
+  declare code: string
+  @column.dateTime({ autoCreate: true })
+  declare createdAt: DateTime
+  @column.dateTime()
+  declare deletedAt: DateTime | null
+  @column()
+  declare displayName: string
+  @column()
+  declare email: string | null
+  @column({ isPrimary: true })
+  declare id: number
+  @column()
+  declare name: string
+  @column()
+  declare phoneNumber: string | null
+  @column.dateTime()
+  declare registeredDate: DateTime | null
+  @column()
+  declare registeredNumber: string | null
+  @column()
+  declare remaks: string | null
+  @column.dateTime({ autoCreate: true, autoUpdate: true })
+  declare updatedAt: DateTime
+}
+
+export class MCompanyAddressSchema extends BaseModel {
+  static $columns = ['active', 'address', 'addressType', 'attention', 'companyId', 'createdAt', 'deletedAt', 'id', 'subdistrictId', 'updatedAt'] as const
+  $columns = MCompanyAddressSchema.$columns
+  @column()
+  declare active: boolean
+  @column()
+  declare address: string
+  @column()
+  declare addressType: string
+  @column()
+  declare attention: string
+  @column()
+  declare companyId: number
+  @column.dateTime({ autoCreate: true })
+  declare createdAt: DateTime
+  @column.dateTime()
+  declare deletedAt: DateTime | null
+  @column({ isPrimary: true })
+  declare id: number
+  @column()
+  declare subdistrictId: number | null
+  @column.dateTime({ autoCreate: true, autoUpdate: true })
+  declare updatedAt: DateTime
+}
+
+export class MCompanyContactSchema extends BaseModel {
+  static $columns = ['active', 'companyId', 'contactTypeId', 'createdAt', 'deletedAt', 'description', 'id', 'primary', 'updatedAt'] as const
+  $columns = MCompanyContactSchema.$columns
+  @column()
+  declare active: boolean
+  @column()
+  declare companyId: number
+  @column()
+  declare contactTypeId: number
+  @column.dateTime({ autoCreate: true })
+  declare createdAt: DateTime
+  @column.dateTime()
+  declare deletedAt: DateTime | null
+  @column()
+  declare description: string | null
+  @column({ isPrimary: true })
+  declare id: number
+  @column()
+  declare primary: boolean
+  @column.dateTime({ autoCreate: true, autoUpdate: true })
+  declare updatedAt: DateTime
+}
+
+export class MCompanyContactPersonSchema extends BaseModel {
+  static $columns = ['active', 'companyId', 'createdAt', 'deletedAt', 'email', 'firstName', 'id', 'lastName', 'phoneNumber', 'salutationId', 'updatedAt'] as const
+  $columns = MCompanyContactPersonSchema.$columns
+  @column()
+  declare active: boolean
+  @column()
+  declare companyId: number
+  @column.dateTime({ autoCreate: true })
+  declare createdAt: DateTime
+  @column.dateTime()
+  declare deletedAt: DateTime | null
+  @column()
+  declare email: string
+  @column()
+  declare firstName: string
+  @column({ isPrimary: true })
+  declare id: number
+  @column()
+  declare lastName: string | null
+  @column()
+  declare phoneNumber: string
+  @column()
+  declare salutationId: number
+  @column.dateTime({ autoCreate: true, autoUpdate: true })
+  declare updatedAt: DateTime
+}
+
+export class MCompanyEmployeeSchema extends BaseModel {
+  static $columns = ['active', 'companyId', 'createdAt', 'deletedAt', 'employeeNumber', 'id', 'jobPositionId', 'personId', 'practitionerNumber', 'source', 'updatedAt', 'workingUnitId'] as const
+  $columns = MCompanyEmployeeSchema.$columns
+  @column()
+  declare active: boolean
+  @column()
+  declare companyId: number
+  @column.dateTime({ autoCreate: true })
+  declare createdAt: DateTime
+  @column.dateTime()
+  declare deletedAt: DateTime | null
+  @column()
+  declare employeeNumber: string | null
+  @column({ isPrimary: true })
+  declare id: number
+  @column()
+  declare jobPositionId: number
+  @column()
+  declare personId: number
+  @column()
+  declare practitionerNumber: string | null
+  @column()
+  declare source: any
+  @column.dateTime({ autoCreate: true, autoUpdate: true })
+  declare updatedAt: DateTime
+  @column()
+  declare workingUnitId: number
+}
+
+export class MContactTypeSchema extends BaseModel {
+  static $columns = ['active', 'code', 'createdAt', 'deletedAt', 'description', 'id', 'name', 'updatedAt'] as const
+  $columns = MContactTypeSchema.$columns
+  @column()
+  declare active: boolean
+  @column()
+  declare code: string
+  @column.dateTime({ autoCreate: true })
+  declare createdAt: DateTime
+  @column.dateTime()
+  declare deletedAt: DateTime | null
+  @column()
+  declare description: string | null
+  @column({ isPrimary: true })
+  declare id: number
+  @column()
+  declare name: string
+  @column.dateTime({ autoCreate: true, autoUpdate: true })
+  declare updatedAt: DateTime
+}
+
+export class MCountrySchema extends BaseModel {
+  static $columns = ['active', 'code', 'createdAt', 'deletedAt', 'id', 'isoCode', 'isoName', 'name', 'phoneCode', 'updatedAt'] as const
+  $columns = MCountrySchema.$columns
+  @column()
+  declare active: boolean
+  @column()
+  declare code: string
+  @column.dateTime({ autoCreate: true })
+  declare createdAt: DateTime
+  @column.dateTime()
+  declare deletedAt: DateTime | null
+  @column({ isPrimary: true })
+  declare id: number
+  @column()
+  declare isoCode: string | null
+  @column()
+  declare isoName: string | null
+  @column()
+  declare name: string
+  @column()
+  declare phoneCode: string | null
+  @column.dateTime({ autoCreate: true, autoUpdate: true })
+  declare updatedAt: DateTime
+}
+
+export class MDistrictSchema extends BaseModel {
+  static $columns = ['active', 'cityId', 'code', 'createdAt', 'deletedAt', 'id', 'name', 'updatedAt'] as const
+  $columns = MDistrictSchema.$columns
+  @column()
+  declare active: boolean
+  @column()
+  declare cityId: number
+  @column()
+  declare code: string
+  @column.dateTime({ autoCreate: true })
+  declare createdAt: DateTime
+  @column.dateTime()
+  declare deletedAt: DateTime | null
+  @column({ isPrimary: true })
+  declare id: number
+  @column()
+  declare name: string
+  @column.dateTime({ autoCreate: true, autoUpdate: true })
+  declare updatedAt: DateTime
+}
+
+export class MFileSchema extends BaseModel {
+  static $columns = ['createdAt', 'deletedAt', 'extension', 'id', 'key', 'mimeType', 'originName', 'size', 'updatedAt'] as const
+  $columns = MFileSchema.$columns
+  @column.dateTime({ autoCreate: true })
+  declare createdAt: DateTime
+  @column.dateTime()
+  declare deletedAt: DateTime | null
+  @column()
+  declare extension: string
+  @column({ isPrimary: true })
+  declare id: number
+  @column()
+  declare key: string
+  @column()
+  declare mimeType: string
+  @column()
+  declare originName: string
+  @column()
+  declare size: number
+  @column.dateTime({ autoCreate: true, autoUpdate: true })
+  declare updatedAt: DateTime | null
+}
+
+export class MIdentitySchema extends BaseModel {
+  static $columns = ['active', 'code', 'createdAt', 'deletedAt', 'id', 'maxLength', 'minLength', 'name', 'updatedAt'] as const
+  $columns = MIdentitySchema.$columns
+  @column()
+  declare active: boolean
+  @column()
+  declare code: string
+  @column.dateTime({ autoCreate: true })
+  declare createdAt: DateTime
+  @column.dateTime()
+  declare deletedAt: DateTime | null
+  @column({ isPrimary: true })
+  declare id: number
+  @column()
+  declare maxLength: number | null
+  @column()
+  declare minLength: number | null
+  @column()
+  declare name: string
+  @column.dateTime({ autoCreate: true, autoUpdate: true })
+  declare updatedAt: DateTime
+}
+
+export class MJobPositionSchema extends BaseModel {
+  static $columns = ['active', 'code', 'createdAt', 'deletedAt', 'description', 'id', 'name', 'updatedAt'] as const
+  $columns = MJobPositionSchema.$columns
+  @column()
+  declare active: boolean
+  @column()
+  declare code: string
+  @column.dateTime({ autoCreate: true })
+  declare createdAt: DateTime
+  @column.dateTime()
+  declare deletedAt: DateTime | null
+  @column()
+  declare description: string | null
+  @column({ isPrimary: true })
+  declare id: number
+  @column()
+  declare name: string
+  @column.dateTime({ autoCreate: true, autoUpdate: true })
+  declare updatedAt: DateTime
+}
+
+export class MMenuSchema extends BaseModel {
+  static $columns = ['active', 'category', 'code', 'createdAt', 'deletedAt', 'group', 'groupPosition', 'icon', 'id', 'isParentSubMenu', 'link', 'parentId', 'position', 'title', 'updatedAt'] as const
+  $columns = MMenuSchema.$columns
+  @column()
+  declare active: boolean
+  @column()
+  declare category: string | null
+  @column()
+  declare code: string
+  @column.dateTime({ autoCreate: true })
+  declare createdAt: DateTime
+  @column.dateTime()
+  declare deletedAt: DateTime | null
+  @column()
+  declare group: string | null
+  @column()
+  declare groupPosition: string | null
+  @column()
+  declare icon: string | null
+  @column({ isPrimary: true })
+  declare id: number
+  @column()
+  declare isParentSubMenu: boolean
+  @column()
+  declare link: string | null
+  @column()
+  declare parentId: number | null
+  @column()
+  declare position: number
+  @column()
+  declare title: string
+  @column.dateTime({ autoCreate: true, autoUpdate: true })
+  declare updatedAt: DateTime
+}
+
+export class MPersonIdentitySchema extends BaseModel {
+  static $columns = ['active', 'countryId', 'createdAt', 'deletedAt', 'expiredDate', 'fileIdentityId', 'id', 'identityId', 'issuer', 'number', 'personId', 'primary', 'updatedAt'] as const
+  $columns = MPersonIdentitySchema.$columns
+  @column()
+  declare active: boolean
+  @column()
+  declare countryId: number
+  @column.dateTime({ autoCreate: true })
+  declare createdAt: DateTime
+  @column.dateTime()
+  declare deletedAt: DateTime | null
+  @column.dateTime()
+  declare expiredDate: DateTime | null
+  @column()
+  declare fileIdentityId: number | null
+  @column({ isPrimary: true })
+  declare id: number
+  @column()
+  declare identityId: number
+  @column()
+  declare issuer: string | null
+  @column()
+  declare number: string
+  @column()
+  declare personId: number
+  @column()
+  declare primary: boolean
+  @column.dateTime({ autoCreate: true, autoUpdate: true })
+  declare updatedAt: DateTime
+}
+
+export class MPersonSchema extends BaseModel {
+  static $columns = ['active', 'createdAt', 'id', 'medicalRecordNumber', 'name', 'nik', 'practitionerNumber', 'sign', 'tenantId', 'updatedAt'] as const
+  $columns = MPersonSchema.$columns
+  @column()
+  declare active: boolean
+  @column.dateTime({ autoCreate: true })
+  declare createdAt: DateTime
+  @column({ isPrimary: true })
+  declare id: number
+  @column()
+  declare medicalRecordNumber: string | null
+  @column()
+  declare name: string
+  @column()
+  declare nik: string
+  @column()
+  declare practitionerNumber: string | null
+  @column()
+  declare sign: string | null
+  @column()
+  declare tenantId: string | null
+  @column.dateTime({ autoCreate: true, autoUpdate: true })
+  declare updatedAt: DateTime
+}
+
+export class EsignMPersonSchema extends BaseModel {
+  static $columns = ['active', 'address', 'companyId', 'createdAt', 'dateOfBirth', 'deletedAt', 'email', 'filesId', 'gender', 'id', 'kycVerified', 'medicalRecordNumber', 'name', 'phoneNumber', 'placeOfBirth', 'signId', 'signSyncToPeruri', 'subdistrictId', 'type', 'updatedAt'] as const
+  $columns = EsignMPersonSchema.$columns
+  @column()
+  declare active: boolean
+  @column()
+  declare address: string | null
+  @column()
+  declare companyId: number | null
+  @column.dateTime({ autoCreate: true })
+  declare createdAt: DateTime
+  @column.dateTime()
+  declare dateOfBirth: DateTime | null
+  @column.dateTime()
+  declare deletedAt: DateTime | null
+  @column()
+  declare email: string | null
+  @column({ columnName: 'filesId' })
+  declare filesId: number | null
+  @column()
+  declare gender: string | null
+  @column({ isPrimary: true })
+  declare id: number
+  @column()
+  declare kycVerified: boolean
+  @column()
+  declare medicalRecordNumber: string | null
+  @column()
+  declare name: string
+  @column()
+  declare phoneNumber: string | null
+  @column()
+  declare placeOfBirth: string | null
+  @column()
+  declare signId: number | null
+  @column()
+  declare signSyncToPeruri: boolean
+  @column()
+  declare subdistrictId: number | null
+  @column()
+  declare type: string
+  @column.dateTime({ autoCreate: true, autoUpdate: true })
+  declare updatedAt: DateTime
+}
+
+export class MProvinceSchema extends BaseModel {
+  static $columns = ['active', 'code', 'countryId', 'createdAt', 'deletedAt', 'id', 'name', 'sniName', 'updatedAt'] as const
+  $columns = MProvinceSchema.$columns
+  @column()
+  declare active: boolean
+  @column()
+  declare code: string | null
+  @column()
+  declare countryId: number | null
+  @column.dateTime({ autoCreate: true })
+  declare createdAt: DateTime
+  @column.dateTime()
+  declare deletedAt: DateTime | null
+  @column({ isPrimary: true })
+  declare id: number
+  @column()
+  declare name: string
+  @column()
+  declare sniName: string | null
+  @column.dateTime({ autoCreate: true, autoUpdate: true })
+  declare updatedAt: DateTime | null
+}
+
+export class MRoleSchema extends BaseModel {
+  static $columns = ['active', 'code', 'createdAt', 'deletedAt', 'description', 'id', 'name', 'updatedAt'] as const
+  $columns = MRoleSchema.$columns
+  @column()
+  declare active: boolean
+  @column()
+  declare code: string
+  @column.dateTime({ autoCreate: true })
+  declare createdAt: DateTime
+  @column.dateTime()
+  declare deletedAt: DateTime | null
+  @column()
+  declare description: string | null
+  @column({ isPrimary: true })
+  declare id: number
+  @column()
+  declare name: string
+  @column.dateTime({ autoCreate: true, autoUpdate: true })
+  declare updatedAt: DateTime
+}
+
+export class MSalutationSchema extends BaseModel {
+  static $columns = ['active', 'code', 'createdAt', 'deletedAt', 'description', 'id', 'name', 'updatedAt'] as const
+  $columns = MSalutationSchema.$columns
+  @column()
+  declare active: boolean
+  @column()
+  declare code: string
+  @column.dateTime({ autoCreate: true })
+  declare createdAt: DateTime
+  @column.dateTime()
+  declare deletedAt: DateTime | null
+  @column()
+  declare description: string | null
+  @column({ isPrimary: true })
+  declare id: number
+  @column()
+  declare name: string
+  @column.dateTime({ autoCreate: true, autoUpdate: true })
+  declare updatedAt: DateTime
+}
+
+export class MStatusSchema extends BaseModel {
+  static $columns = ['active', 'createdAt', 'deletedAt', 'id', 'name', 'updatedAt'] as const
+  $columns = MStatusSchema.$columns
+  @column()
+  declare active: boolean
+  @column.dateTime({ autoCreate: true })
+  declare createdAt: DateTime
+  @column.dateTime()
+  declare deletedAt: DateTime | null
+  @column({ isPrimary: true })
+  declare id: number
+  @column()
+  declare name: string
+  @column.dateTime({ autoCreate: true, autoUpdate: true })
+  declare updatedAt: DateTime
+}
+
+export class MSubdistrictSchema extends BaseModel {
+  static $columns = ['active', 'code', 'createdAt', 'deletedAt', 'districtId', 'id', 'name', 'postalCode', 'updatedAt'] as const
+  $columns = MSubdistrictSchema.$columns
+  @column()
+  declare active: boolean
+  @column()
+  declare code: string
+  @column.dateTime({ autoCreate: true })
+  declare createdAt: DateTime
+  @column.dateTime()
+  declare deletedAt: DateTime | null
+  @column()
+  declare districtId: number
+  @column({ isPrimary: true })
+  declare id: number
+  @column()
+  declare name: string
+  @column()
+  declare postalCode: string | null
+  @column.dateTime({ autoCreate: true, autoUpdate: true })
+  declare updatedAt: DateTime
+}
+
+export class MTimezoneSchema extends BaseModel {
+  static $columns = ['abbrevationDst', 'abbrevationSdt', 'active', 'code', 'createdAt', 'deletedAt', 'id', 'name', 'offsetDst', 'offsetSdt', 'updatedAt'] as const
+  $columns = MTimezoneSchema.$columns
+  @column()
+  declare abbrevationDst: string
+  @column()
+  declare abbrevationSdt: string
+  @column()
+  declare active: boolean
+  @column()
+  declare code: string
+  @column.dateTime({ autoCreate: true })
+  declare createdAt: DateTime
+  @column.dateTime()
+  declare deletedAt: DateTime | null
+  @column({ isPrimary: true })
+  declare id: number
+  @column()
+  declare name: string
+  @column()
+  declare offsetDst: string
+  @column()
+  declare offsetSdt: string
+  @column.dateTime({ autoCreate: true, autoUpdate: true })
+  declare updatedAt: DateTime
+}
+
+export class MUserSchema extends BaseModel {
+  static $columns = ['createdAt', 'email', 'id', 'password', 'personId', 'updatedAt', 'username'] as const
+  $columns = MUserSchema.$columns
   @column.dateTime({ autoCreate: true })
   declare createdAt: DateTime
   @column()
   declare email: string
-  @column()
-  declare fullName: string | null
   @column({ isPrimary: true })
   declare id: number
   @column({ serializeAs: null })
   declare password: string
+  @column()
+  declare personId: number
   @column.dateTime({ autoCreate: true, autoUpdate: true })
-  declare updatedAt: DateTime | null
+  declare updatedAt: DateTime
+  @column()
+  declare username: string
+}
+
+export class EsignMUserSchema extends BaseModel {
+  static $columns = ['companyId', 'createdAt', 'deletedAt', 'emailVerified', 'id', 'password', 'personId', 'profilePhotoId', 'roleId', 'status', 'syncWithHis', 'syncWithPeruri', 'updatedAt', 'username'] as const
+  $columns = EsignMUserSchema.$columns
+  @column()
+  declare companyId: number | null
+  @column.dateTime({ autoCreate: true })
+  declare createdAt: DateTime
+  @column.dateTime()
+  declare deletedAt: DateTime | null
+  @column()
+  declare emailVerified: boolean
+  @column({ isPrimary: true })
+  declare id: number
+  @column({ serializeAs: null })
+  declare password: string
+  @column()
+  declare personId: number
+  @column()
+  declare profilePhotoId: number | null
+  @column()
+  declare roleId: number | null
+  @column()
+  declare status: string | null
+  @column()
+  declare syncWithHis: boolean
+  @column()
+  declare syncWithPeruri: boolean
+  @column.dateTime({ autoCreate: true, autoUpdate: true })
+  declare updatedAt: DateTime
+  @column()
+  declare username: string
+}
+
+export class MWorkingUnitSchema extends BaseModel {
+  static $columns = ['active', 'code', 'createdAt', 'deletedAt', 'description', 'id', 'name', 'updatedAt'] as const
+  $columns = MWorkingUnitSchema.$columns
+  @column()
+  declare active: boolean
+  @column()
+  declare code: string
+  @column.dateTime({ autoCreate: true })
+  declare createdAt: DateTime
+  @column.dateTime()
+  declare deletedAt: DateTime | null
+  @column()
+  declare description: string | null
+  @column({ isPrimary: true })
+  declare id: number
+  @column()
+  declare name: string
+  @column.dateTime({ autoCreate: true, autoUpdate: true })
+  declare updatedAt: DateTime
+}
+
+export class RelDocumentStatusSchema extends BaseModel {
+  static $columns = ['active', 'createdAt', 'deletedAt', 'documentId', 'id', 'statusId', 'updatedAt'] as const
+  $columns = RelDocumentStatusSchema.$columns
+  @column()
+  declare active: boolean
+  @column.dateTime({ autoCreate: true })
+  declare createdAt: DateTime
+  @column.dateTime()
+  declare deletedAt: DateTime | null
+  @column()
+  declare documentId: number
+  @column({ isPrimary: true })
+  declare id: number
+  @column()
+  declare statusId: number
+  @column.dateTime({ autoCreate: true, autoUpdate: true })
+  declare updatedAt: DateTime
+}
+
+export class RolesHasMenuSchema extends BaseModel {
+  static $columns = ['active', 'create', 'createdAt', 'delete', 'deletedAt', 'id', 'menuId', 'read', 'roleId', 'update', 'updatedAt'] as const
+  $columns = RolesHasMenuSchema.$columns
+  @column()
+  declare active: boolean
+  @column()
+  declare create: boolean
+  @column.dateTime({ autoCreate: true })
+  declare createdAt: DateTime
+  @column()
+  declare delete: boolean
+  @column.dateTime()
+  declare deletedAt: DateTime | null
+  @column({ isPrimary: true })
+  declare id: number
+  @column()
+  declare menuId: number
+  @column()
+  declare read: boolean
+  @column()
+  declare roleId: number
+  @column()
+  declare update: boolean
+  @column.dateTime({ autoCreate: true, autoUpdate: true })
+  declare updatedAt: DateTime
+}
+
+export class TCertificatePeruriSchema extends BaseModel {
+  static $columns = ['createdAt', 'deletedAt', 'expiryDate', 'id', 'issuesDate', 'lastCheckAttemptAt', 'lastCheckedAt', 'status', 'updatedAt', 'userId'] as const
+  $columns = TCertificatePeruriSchema.$columns
+  @column.dateTime({ autoCreate: true })
+  declare createdAt: DateTime
+  @column.dateTime()
+  declare deletedAt: DateTime | null
+  @column.dateTime()
+  declare expiryDate: DateTime | null
+  @column({ isPrimary: true })
+  declare id: number
+  @column.dateTime()
+  declare issuesDate: DateTime | null
+  @column.dateTime()
+  declare lastCheckAttemptAt: DateTime | null
+  @column.dateTime()
+  declare lastCheckedAt: DateTime | null
+  @column()
+  declare status: string
+  @column.dateTime({ autoCreate: true, autoUpdate: true })
+  declare updatedAt: DateTime
+  @column()
+  declare userId: number
+}
+
+export class TDocumentSignerSchema extends BaseModel {
+  static $columns = ['active', 'createdAt', 'deletedAt', 'documentId', 'email', 'id', 'name', 'practitionerId', 'type', 'updatedAt'] as const
+  $columns = TDocumentSignerSchema.$columns
+  @column()
+  declare active: boolean
+  @column.dateTime({ autoCreate: true })
+  declare createdAt: DateTime
+  @column.dateTime()
+  declare deletedAt: DateTime | null
+  @column()
+  declare documentId: number
+  @column()
+  declare email: string
+  @column({ isPrimary: true })
+  declare id: number
+  @column()
+  declare name: string
+  @column()
+  declare practitionerId: number | null
+  @column()
+  declare type: string
+  @column.dateTime({ autoCreate: true, autoUpdate: true })
+  declare updatedAt: DateTime
+}
+
+export class TDocumentSchema extends BaseModel {
+  static $columns = ['active', 'createdAt', 'date', 'deletedAt', 'fileUrl', 'id', 'name', 'patientName', 'referenceNumber', 'registrationNumber', 'updatedAt'] as const
+  $columns = TDocumentSchema.$columns
+  @column()
+  declare active: boolean
+  @column.dateTime({ autoCreate: true })
+  declare createdAt: DateTime
+  @column.dateTime()
+  declare date: DateTime
+  @column.dateTime()
+  declare deletedAt: DateTime | null
+  @column()
+  declare fileUrl: string
+  @column({ isPrimary: true })
+  declare id: number
+  @column()
+  declare name: string | null
+  @column()
+  declare patientName: string
+  @column()
+  declare referenceNumber: string
+  @column()
+  declare registrationNumber: string
+  @column.dateTime({ autoCreate: true, autoUpdate: true })
+  declare updatedAt: DateTime
+}
+
+export class TEmployeeSyncLogDetailSchema extends BaseModel {
+  static $columns = ['companyEmployeeId', 'createdAt', 'employeeNumber', 'errorCode', 'errorMessage', 'id', 'integrationLogId', 'nikEncrypted', 'personId', 'recordIndex', 'status'] as const
+  $columns = TEmployeeSyncLogDetailSchema.$columns
+  @column()
+  declare companyEmployeeId: number | null
+  @column.dateTime({ autoCreate: true })
+  declare createdAt: DateTime
+  @column()
+  declare employeeNumber: string | null
+  @column()
+  declare errorCode: string | null
+  @column()
+  declare errorMessage: string | null
+  @column({ isPrimary: true })
+  declare id: number
+  @column()
+  declare integrationLogId: number
+  @column()
+  declare nikEncrypted: string | null
+  @column()
+  declare personId: number | null
+  @column()
+  declare recordIndex: number
+  @column()
+  declare status: any
+}
+
+export class THisIntegrationLogSchema extends BaseModel {
+  static $columns = ['clientId', 'companyId', 'completedAt', 'createdAt', 'endpoint', 'errorMessage', 'failedCount', 'httpStatus', 'id', 'integrationType', 'method', 'payloadHash', 'requestId', 'requestPayloadEncrypted', 'responsePayloadEncrypted', 'sourceIp', 'startedAt', 'status', 'successCount', 'totalRecords', 'updatedAt'] as const
+  $columns = THisIntegrationLogSchema.$columns
+  @column()
+  declare clientId: number
+  @column()
+  declare companyId: number
+  @column.dateTime()
+  declare completedAt: DateTime | null
+  @column.dateTime({ autoCreate: true })
+  declare createdAt: DateTime
+  @column()
+  declare endpoint: string
+  @column()
+  declare errorMessage: string | null
+  @column()
+  declare failedCount: number
+  @column()
+  declare httpStatus: number | null
+  @column({ isPrimary: true })
+  declare id: number
+  @column()
+  declare integrationType: string
+  @column()
+  declare method: string
+  @column()
+  declare payloadHash: string | null
+  @column()
+  declare requestId: string
+  @column()
+  declare requestPayloadEncrypted: string | null
+  @column()
+  declare responsePayloadEncrypted: string | null
+  @column()
+  declare sourceIp: string | null
+  @column.dateTime()
+  declare startedAt: DateTime
+  @column()
+  declare status: any
+  @column()
+  declare successCount: number
+  @column()
+  declare totalRecords: number
+  @column.dateTime({ autoCreate: true, autoUpdate: true })
+  declare updatedAt: DateTime
+}
+
+export class TOnboardingBatchSchema extends BaseModel {
+  static $columns = ['companyId', 'createdAt', 'deletedAt', 'failedCount', 'id', 'skippedCount', 'status', 'successCount', 'totalCount', 'updatedAt'] as const
+  $columns = TOnboardingBatchSchema.$columns
+  @column()
+  declare companyId: number
+  @column.dateTime({ autoCreate: true })
+  declare createdAt: DateTime
+  @column.dateTime()
+  declare deletedAt: DateTime | null
+  @column()
+  declare failedCount: number
+  @column({ isPrimary: true })
+  declare id: number
+  @column()
+  declare skippedCount: number
+  @column()
+  declare status: any
+  @column()
+  declare successCount: number
+  @column()
+  declare totalCount: number
+  @column.dateTime({ autoCreate: true, autoUpdate: true })
+  declare updatedAt: DateTime
+}
+
+export class TOnboardingBatchItemSchema extends BaseModel {
+  static $columns = ['attempts', 'batchId', 'companyEmployeeId', 'createdAt', 'errorCode', 'errorMessage', 'expiry', 'id', 'invitationSentAt', 'nextCheckAt', 'registrationId', 'registrationLink', 'status', 'updatedAt'] as const
+  $columns = TOnboardingBatchItemSchema.$columns
+  @column()
+  declare attempts: number
+  @column()
+  declare batchId: number
+  @column()
+  declare companyEmployeeId: number
+  @column.dateTime({ autoCreate: true })
+  declare createdAt: DateTime
+  @column()
+  declare errorCode: string | null
+  @column()
+  declare errorMessage: string | null
+  @column.dateTime()
+  declare expiry: DateTime | null
+  @column({ isPrimary: true })
+  declare id: number
+  @column.dateTime()
+  declare invitationSentAt: DateTime | null
+  @column.dateTime()
+  declare nextCheckAt: DateTime | null
+  @column()
+  declare registrationId: string | null
+  @column()
+  declare registrationLink: string | null
+  @column()
+  declare status: any
+  @column.dateTime({ autoCreate: true, autoUpdate: true })
+  declare updatedAt: DateTime
 }

@@ -9,22 +9,28 @@
 |
 */
 
-import { Env } from '@adonisjs/core/env'
+import { Env } from "@adonisjs/core/env";
 
-export default await Env.create(new URL('../', import.meta.url), {
+export default await Env.create(new URL("../", import.meta.url), {
   // Node
-  NODE_ENV: Env.schema.enum(['development', 'production', 'test'] as const),
+  NODE_ENV: Env.schema.enum(["development", "production", "test"] as const),
   PORT: Env.schema.number(),
-  HOST: Env.schema.string({ format: 'host' }),
+  HOST: Env.schema.string({ format: "host" }),
   LOG_LEVEL: Env.schema.string(),
 
   // App
   APP_KEY: Env.schema.secret(),
-  APP_URL: Env.schema.string({ format: 'url', tld: false }),
+  APP_URL: Env.schema.string({ format: "url", tld: false }),
 
   // Session
-  SESSION_DRIVER: Env.schema.enum(['cookie', 'memory', 'database'] as const),
+  SESSION_DRIVER: Env.schema.enum(["cookie", "memory", "database"] as const),
 
   // Database
   DB_DATABASE: Env.schema.string(),
-})
+
+  PG_PORT: Env.schema.number(),
+  PG_USER: Env.schema.string(),
+  PG_PASSWORD: Env.schema.string.optional(),
+  PG_DB_NAME: Env.schema.string(),
+  PG_SCHEMA: Env.schema.string.optional(),
+});
